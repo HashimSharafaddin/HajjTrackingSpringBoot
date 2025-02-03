@@ -16,9 +16,7 @@ public class SaveGpsPointRequest extends BaseRequest{
     public void setPointDesc(String pointDesc) {
         this.pointDesc = pointDesc;
     }
-
-
-
+    
 
     public String getgCode() {
         return gCode;
