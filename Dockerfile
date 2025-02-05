@@ -2,9 +2,9 @@ FROM amazoncorretto:17
 VOLUME /tmp
 EXPOSE 8089
 # Copy the jar file into our app
-COPY build/libs/*.jar /app/app.jar
-#COPY build/libs/*.jar app.jar
-CMD ["java","-Djava.security.egd=file:/dev/./urandom","-jar","/app/app.jar"]
+#COPY build/libs/*.jar /app/app.jar
+COPY build/libs/*.jar app.jar
+#CMD ["java","-Djava.security.egd=file:/dev/./urandom","-jar","/app/app.jar"]
 
 ENTRYPOINT ["java","-jar","/app.jar"]
 
