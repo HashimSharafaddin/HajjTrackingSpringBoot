@@ -15,12 +15,13 @@ COPY build.gradle .
 COPY settings.gradle .
 
 # Build the JAR using Gradle
-#RUN ./gradlew clean build --no-daemon
+RUN ./gradlew clean build --no-daemon
 
 
 COPY build/libs/hajj-tracking-0.0.1-SNAPSHOT.jar app.jar
 
 
+CMD ["java", "-jar", "app.jar"]
 #CMD ["java","-Djava.security.egd=file:/dev/./urandom","-jar","/app/app.jar"]
 
 # Expose port 8080 for the application
