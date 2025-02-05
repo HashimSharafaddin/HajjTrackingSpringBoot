@@ -17,6 +17,8 @@ COPY settings.gradle .
 # Build the JAR using Gradle
 RUN ./gradlew clean build --no-daemon
 
+# Ensure the JAR file exists
+RUN ls -l build/libs
 
 COPY build/libs/hajj-tracking-0.0.1-SNAPSHOT.jar app.jar
 
