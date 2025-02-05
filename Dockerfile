@@ -9,11 +9,16 @@ VOLUME /tmp
 #COPY build/libs/*.jar /app/app.jar
 #COPY build/libs/*.jar app.jar
 
+COPY gradlew .
+COPY gradle/ gradle/
+COPY build.gradle .
+COPY settings.gradle .
+
 # Build the JAR using Gradle
-RUN ./gradlew clean build --no-daemon
+#RUN ./gradlew clean build --no-daemon
 
 
-COPY build/libs/hajj-Tracking-0.0.1-SNAPSHOT.jar app.jar
+COPY build/libs/hajj-tracking-0.0.1-SNAPSHOT.jar app.jar
 
 
 #CMD ["java","-Djava.security.egd=file:/dev/./urandom","-jar","/app/app.jar"]
