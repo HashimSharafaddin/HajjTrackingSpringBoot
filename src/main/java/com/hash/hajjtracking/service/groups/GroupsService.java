@@ -84,8 +84,7 @@ public class GroupsService {
 
         GroupMembers existedMember = membersRepository.findByUser(user);
         if (existedMember!=null){
-            response = new ApiResponse<>(new ApiResult(Constants.userAlreadyInGroupErrNo,
-                    "User already inside a group", false), null );
+            response = new ApiResponse<>(new ApiResult(Constants.userAlreadyInGroupErrNo, "User already inside a group", false), null );
             return response;
         }
 
@@ -99,6 +98,7 @@ public class GroupsService {
         group.setgDesc(request.getgDesc());
         group.setCircleArea(Integer.parseInt(request.getCircleArea()));
         group.setgCode(code);
+        group.setCreateDate(new Date());
         group.setgType(request.getGroupType());
         group.setgCurrentStep("1");
         TrackingGroup savedGroup = groupsRepository.save(group);
@@ -106,6 +106,7 @@ public class GroupsService {
         GroupMembers members = new GroupMembers();
         members.setCreator(true);
         members.setUser(user);
+        members.setJoinDate(new Date());
         members.setTrackGroup(savedGroup);
 
         GroupMembers savedMember = membersRepository.save(members);
@@ -167,6 +168,7 @@ public class GroupsService {
         GroupMembers members = new GroupMembers();
         members.setCreator(false);
         members.setUser(user);
+        members.setJoinDate(new Date());
         members.setTrackGroup(group);
 
         GroupMembers savedMember = membersRepository.save(members);
