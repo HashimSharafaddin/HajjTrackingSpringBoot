@@ -1,0 +1,16 @@
+# Ignore Gradle wrapper files
+.gradle
+#build/
+
+# Ignore IDE files
+.idea/
+*.iml
+*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore Dockerfile and .dockerignore for any subsequent builds
+Dockerfile
+.dockerignore

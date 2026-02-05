@@ -40,7 +40,4 @@ public interface MembersRepository extends JpaRepository<GroupMembers, Long> {
      void deleteMessagesMemberId(long from_member_id, long to_member_id);
 
 
-//     Optional<GroupMembers> findByUser(User user);
-
-
 }

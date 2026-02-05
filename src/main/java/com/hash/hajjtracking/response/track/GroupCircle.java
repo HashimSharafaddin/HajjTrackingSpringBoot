@@ -6,7 +6,7 @@ import com.hash.hajjtracking.model.TrackingGroup;
 
 public class GroupCircle {
 
-//     private String gId;
+
      private String gCode;
      private String gName;
      private String circleArea;

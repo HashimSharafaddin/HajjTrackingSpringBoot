@@ -19,9 +19,6 @@ public class AddGatheringPointRequest extends  BaseRequest{
 
     private String gCode;
 
-//    @NotBlank(message = "gatherDate is required")
-//    private String gatherDate;
-
     @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd HH:mm:ss")
     private Date gatherDate;
 
@@ -60,15 +57,6 @@ public class AddGatheringPointRequest extends  BaseRequest{
     public void setgCode(String gCode) {
         this.gCode = gCode;
     }
-
-//    public String getGatherDate() {
-//        return gatherDate;
-//    }
-//
-//    public void setGatherDate(String gatherDate) {
-//        this.gatherDate = gatherDate;
-//    }
-
 
     public Date getGatherDate() {
         return gatherDate;

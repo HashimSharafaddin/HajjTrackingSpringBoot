@@ -30,24 +30,18 @@ import java.util.UUID;
 
 @Service
 public class GroupsService {
-
-
     private final GroupsRepository groupsRepository;
     private final MembersRepository membersRepository;
     private final UserRepository userRepository;
-//    private GatheringPointsRepository gatheringPointsRepository;
-
 
     @Autowired
     public GroupsService(GroupsRepository repository,
                          MembersRepository membersRepository,
-//                         GatheringPointsRepository gatheringPointsRepository,
                          UserRepository userRepository) {
         super();
         this.groupsRepository = repository;
         this.membersRepository = membersRepository;
         this.userRepository = userRepository;
-//        this.gatheringPointsRepository = gatheringPointsRepository;
     }
 
 

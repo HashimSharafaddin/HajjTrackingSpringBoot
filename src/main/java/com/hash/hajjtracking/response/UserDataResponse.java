@@ -52,7 +52,6 @@ public class UserDataResponse {
 
         private String age;
 
-//        private String firebaseToken="";
 
         @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd")
         private Date create_date;
@@ -126,14 +125,6 @@ public class UserDataResponse {
             this.age = age;
         }
 
-//        public String getFirebaseToken() {
-//            return firebaseToken;
-//        }
-//
-//        public void setFirebaseToken(String firebaseToken) {
-//            this.firebaseToken = firebaseToken;
-//        }
-//
 
         public Date getCreate_date() {
             return create_date;

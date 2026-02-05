@@ -29,7 +29,7 @@ public interface GroupsRepository extends JpaRepository<TrackingGroup, Long> {
     void deleteGroupMessagesByGCode(String gCode);
 
 
- // Custom query to find by createdUser
+    // Custom query to find by createdUser
     Optional<TrackingGroup> findByCreatedUser(User createdUser);
 
     // Alternatively, find by the user ID if you only have the user ID

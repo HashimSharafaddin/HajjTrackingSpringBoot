@@ -151,11 +151,6 @@ public class GatheringPointService {
             existedPoint.setGatheringConfirmFlag(Integer.parseInt(request.getConfirmFlag()));
         }
 
-//        if (request.getGatherDate()!=null && !request.getGatherDate().isEmpty()){
-//
-//        }
-
-
         GatheringPoint savedPoint = gatheringPointsRepository.save(existedPoint);
 
 
